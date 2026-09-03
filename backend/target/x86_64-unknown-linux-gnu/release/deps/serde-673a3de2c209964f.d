@@ -1,0 +1,14 @@
+/Users/egis/MyProjects/stock-bot/backend/target/x86_64-unknown-linux-gnu/release/deps/serde-673a3de2c209964f.d: /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /Users/egis/MyProjects/stock-bot/backend/target/x86_64-unknown-linux-gnu/release/build/serde-435d1cf343cc2f28/out/private.rs
+
+/Users/egis/MyProjects/stock-bot/backend/target/x86_64-unknown-linux-gnu/release/deps/libserde-673a3de2c209964f.rlib: /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /Users/egis/MyProjects/stock-bot/backend/target/x86_64-unknown-linux-gnu/release/build/serde-435d1cf343cc2f28/out/private.rs
+
+/Users/egis/MyProjects/stock-bot/backend/target/x86_64-unknown-linux-gnu/release/deps/libserde-673a3de2c209964f.rmeta: /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /Users/egis/MyProjects/stock-bot/backend/target/x86_64-unknown-linux-gnu/release/build/serde-435d1cf343cc2f28/out/private.rs
+
+/Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs:
+/Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs:
+/Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs:
+/Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs:
+/Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs:
+/Users/egis/MyProjects/stock-bot/backend/target/x86_64-unknown-linux-gnu/release/build/serde-435d1cf343cc2f28/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/egis/MyProjects/stock-bot/backend/target/x86_64-unknown-linux-gnu/release/build/serde-435d1cf343cc2f28/out

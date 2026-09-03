@@ -1,0 +1,14 @@
+/Users/egis/MyProjects/stock-bot/backend/target/x86_64-unknown-linux-gnu/release/deps/thiserror-9a5872f17a217445.d: /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/src/lib.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/src/aserror.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/src/display.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/src/var.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/src/private.rs /Users/egis/MyProjects/stock-bot/backend/target/x86_64-unknown-linux-gnu/release/build/thiserror-da013848b66340f1/out/private.rs
+
+/Users/egis/MyProjects/stock-bot/backend/target/x86_64-unknown-linux-gnu/release/deps/libthiserror-9a5872f17a217445.rlib: /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/src/lib.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/src/aserror.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/src/display.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/src/var.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/src/private.rs /Users/egis/MyProjects/stock-bot/backend/target/x86_64-unknown-linux-gnu/release/build/thiserror-da013848b66340f1/out/private.rs
+
+/Users/egis/MyProjects/stock-bot/backend/target/x86_64-unknown-linux-gnu/release/deps/libthiserror-9a5872f17a217445.rmeta: /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/src/lib.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/src/aserror.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/src/display.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/src/var.rs /Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/src/private.rs /Users/egis/MyProjects/stock-bot/backend/target/x86_64-unknown-linux-gnu/release/build/thiserror-da013848b66340f1/out/private.rs
+
+/Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/src/lib.rs:
+/Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/src/aserror.rs:
+/Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/src/display.rs:
+/Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/src/var.rs:
+/Users/egis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/src/private.rs:
+/Users/egis/MyProjects/stock-bot/backend/target/x86_64-unknown-linux-gnu/release/build/thiserror-da013848b66340f1/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/egis/MyProjects/stock-bot/backend/target/x86_64-unknown-linux-gnu/release/build/thiserror-da013848b66340f1/out
