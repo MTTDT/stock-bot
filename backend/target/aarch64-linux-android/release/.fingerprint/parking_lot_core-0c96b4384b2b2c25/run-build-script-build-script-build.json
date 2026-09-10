@@ -1,0 +1,1 @@
+{"rustc":13901057700629925634,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[6545091685033313457,"build_script_build",false,15919009936661365088]],"local":[{"RerunIfChanged":{"output":"aarch64-linux-android/release/build/parking_lot_core-0c96b4384b2b2c25/output","paths":["build.rs"]}}],"rustflags":[],"config":0,"compile_kind":0}
